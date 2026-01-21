@@ -109,7 +109,8 @@ def xss_lab2(request):
         username = request.POST.get('username', '')
         if username:
             username = username.strip()
-            username = username.replace("<script>", "").replace("</script>", "")
+            # Use case-insensitive regex to remove script tags and their content, including incomplete tags
+            username = re.sub(r'<script\b[^>]*>.*?(?:</script>|$)', '', username, flags=re.IGNORECASE | re.DOTALL)
         else:
             username = "Guest"
         context = {
@@ -155,7 +156,7 @@ def sql_lab(request):
 
             if login.objects.filter(user=name):
 
-                sql_query = "SELECT * FROM introduction_login WHERE user='"+name+"'AND password='"+password+"'"
+                sql_query = "SELECT * FROM introduction_login WHERE user='"+name+"' AND password='"+password+"'"
                 print(sql_query)
                 try:
                     print("\nin try\n")
