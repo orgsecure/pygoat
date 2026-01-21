@@ -155,7 +155,7 @@ def sql_lab(request):
 
             if login.objects.filter(user=name):
 
-                sql_query = "SELECT * FROM introduction_login WHERE user='"+name+"'AND password='"+password+"'"
+                sql_query = "SELECT * FROM introduction_login WHERE user='"+name+"' AND password='"+password+"'"
                 print(sql_query)
                 try:
                     print("\nin try\n")
@@ -239,9 +239,14 @@ def xxe_lab(request):
 @csrf_exempt
 def xxe_see(request):
     if request.user.is_authenticated:
-
-        data=comments.objects.all()
-        com=data[0].comment
+        # Get first comment or create a default one if none exist
+        comment_obj = comments.objects.first()
+        if comment_obj is None:
+            comment_obj = comments.objects.create(
+                name='System',
+                comment='Default comment for XXE lab',
+            )
+        com = comment_obj.comment
         return render(request,'Lab/XXE/xxe_lab.html',{"com":com})
     else:
         return redirect('login')
