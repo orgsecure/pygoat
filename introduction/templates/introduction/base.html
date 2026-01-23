@@ -95,16 +95,16 @@
             </a>
             <ul class="collapse list-unstyled" id="OWASP10_2021">
               <li>
-                <a href="/broken_access_control" class="sidebar-list-items">
+                <button onclick="launchLab('broken_access_lab')" class="sidebar-list-items lab-button">
                   <i class="fas fa-bug"></i>
                   A1: Broken Access Control
-                </a>
+                </button>
               </li>
               <li>
-                <a href="/cryptographic_failure" class="sidebar-list-items">
+                <button onclick="launchLab('crypto_failure_lab')" class="sidebar-list-items lab-button">
                   <i class="fas fa-bug"></i>
                   A2: Cryptographic Failures
-                </a>
+                </button>
               </li>
               <li>
                 <a
@@ -118,63 +118,63 @@
                 </a>
                 <ul class="collapse list-unstyled" id="sqlSubmenu2">
                   <li>
-                    <a href="/injection" class="sidebar-list-items"
+                    <button onclick="launchLab('sql_injection_lab')" class="sidebar-list-items lab-button"
                       >SQl Injection
-                    </a>
+                    </button>
                   </li>
                   <li>
-                    <a href="/cmd" class="sidebar-list-items"
-                      >Command Injection</a
+                    <button onclick="launchLab('command_injection_lab')" class="sidebar-list-items lab-button"
+                      >Command Injection</button
                     >
                   </li>
                   <li>
-                    <a href="/ssti" class="sidebar-list-items"
-                      >Template Injection</a
+                    <button onclick="launchLab('template_injection_lab')" class="sidebar-list-items lab-button"
+                      >Template Injection</button
                     >
                   </li>
                 </ul>
               </li>
               <li>
-                <a href="/insecure-design" class="sidebar-list-items">
+                <button onclick="launchLab('insecure_design_lab')" class="sidebar-list-items lab-button">
                   <i class="fas fa-bug"></i>
                   A4: Insecure Design
-                </a>
+                </button>
               </li>
               <li>
-                <a href="/sec_mis" class="sidebar-list-items">
+                <button onclick="launchLab('sec_misconfig')" class="sidebar-list-items lab-button">
                   <i class="fas fa-bug"></i>
                   A5: Security Misconfiguration
-                </a>
+                </button>
               </li>
               <li>
-                <a href="/a9" class="sidebar-list-items">
+                <button onclick="launchLab('a9_uckv_lab')" class="sidebar-list-items lab-button">
                   <i class="fas fa-bug"></i>
                   A6: Vulnerable and Outdated Components
-                </a>
+                </button>
               </li>
               <li>
-                <a href="/auth_failure" class="sidebar-list-items">
+                <button onclick="launchLab('auth_failure_lab')" class="sidebar-list-items lab-button">
                   <i class="fas fa-bug"></i>
                   A7: Identification and Authentication Failures
-                </a>
+                </button>
               </li>
               <li>
-                <a href="/2021/A8" class="sidebar-list-items">
+                <button onclick="launchLab('software_integrity_lab')" class="sidebar-list-items lab-button">
                   <i class="fas fa-bug"></i>
                   A8: Software and Data Integrity Failures
-                </a>
+                </button>
               </li>
               <li>
-                <a href="/a10" class="sidebar-list-items">
+                <button onclick="launchLab('insufficient_logging_lab')" class="sidebar-list-items lab-button">
                   <i class="fas fa-bug"></i>
                   A9: Security Logging and Monitoring Failures
-                </a>
+                </button>
               </li>
               <li>
-                <a href="/ssrf" class="sidebar-list-items">
+                <button onclick="launchLab('ssrf_lab')" class="sidebar-list-items lab-button">
                   <i class="fas fa-bug"></i>
                   A10: Server-Side Request Forgery
-                </a>
+                </button>
               </li>
             </ul>
 
@@ -532,71 +532,71 @@
               </li>
               <ul class="collapse list-unstyled" id="sqlSubmenu">
                 <li>
-                  <a href="/sql" class="sidebar-list-items">SQl Injection </a>
+                  <button onclick="launchLab('sql_injection_lab')" class="sidebar-list-items lab-button">SQl Injection </button>
                 </li>
                 <li>
-                  <a href="/cmd" class="sidebar-list-items"
-                    >Command Injection</a
+                  <button onclick="launchLab('command_injection_lab')" class="sidebar-list-items lab-button"
+                    >Command Injection</button
                   >
                 </li>
               </ul>
               <li>
-                <a href="/bau" class="sidebar-list-items">
+                <button onclick="launchLab('broken_auth_lab')" class="sidebar-list-items lab-button">
                   <i class="fas fa-bug"></i>
                   A2: Broken Authentication
-                </a>
+                </button>
               </li>
               <li>
-                <a
-                  href="/data_exp"
+                <button
+                  onclick="launchLab('sensitive_data_exposure')"
                   
-                  class="sidebar-list-items"
+                  class="sidebar-list-items lab-button"
                 >
                   <i class="fas fa-bug"></i>
                   A3: Sensitive Data Exposure
-                </a>
+                </button>
               </li>
               <li>
-                <a href="/xxe" class="sidebar-list-items">
+                <button onclick="launchLab('xxe_lab')" class="sidebar-list-items lab-button">
                   <i class="fas fa-bug"></i>
                   A4: XML External Entities (XXE)
-                </a>
+                </button>
               </li>
               <li>
-                <a href="/ba" class="sidebar-list-items">
+                <button onclick="launchLab('broken_access_lab')" class="sidebar-list-items lab-button">
                   <i class="fas fa-bug"></i>
                   A5: Broken Access Control
-                </a>
+                </button>
               </li>
               <li>
-                <a href="/sec_mis" class="sidebar-list-items">
+                <button onclick="launchLab('sec_misconfig')" class="sidebar-list-items lab-button">
                   <i class="fas fa-bug"></i>
                   A6: Security Misconfiguration
-                </a>
+                </button>
               </li>
               <li>
-                <a href="/xss" class="sidebar-list-items">
+                <button onclick="launchLab('xss_lab')" class="sidebar-list-items lab-button">
                   <i class="fas fa-bug"></i>
                   A7: Cross Site Scripting
-                </a>
+                </button>
               </li>
               <li>
-                <a href="/insec_des" class="sidebar-list-items">
+                <button onclick="launchLab('insec_des_lab')" class="sidebar-list-items lab-button">
                   <i class="fas fa-bug"></i>
                   A8: Insecure Deserialization
-                </a>
+                </button>
               </li>
               <li>
-                <a href="/a9" class="sidebar-list-items">
+                <button onclick="launchLab('a9_uckv_lab')" class="sidebar-list-items lab-button">
                   <i class="fas fa-bug"></i>
                   A9: Using Components with Known Vulnerabilities
-                </a>
+                </button>
               </li>
               <li>
-                <a href="/a10" class="sidebar-list-items">
+                <button onclick="launchLab('insufficient_logging_lab')" class="sidebar-list-items lab-button">
                   <i class="fas fa-bug"></i>
                   A10: Insufficient Logging & Monitoring
-                </a>
+                </button>
               </li>
             </ul>
 
@@ -613,9 +613,9 @@
             </a>
             <ul class="collapse list-unstyled" id="challengeSubmenu">
               <li>
-                <a href="{% url 'bopla' %}" class="sidebar-list-items">Challenge 1</a>
-                <a href="{% url 'business_logic' %}" class="sidebar-list-items">Challenge 2</a>
-                <a href="{% url 'security_headers' %}" class="sidebar-list-items">Challenge 3</a>
+                <button onclick="launchLab('bopla_lab')" class="sidebar-list-items lab-button">Challenge 1</button>
+                <button onclick="launchLab('business_logic_lab')" class="sidebar-list-items lab-button">Challenge 2</button>
+                <button onclick="launchLab('security_headers_lab')" class="sidebar-list-items lab-button">Challenge 3</button>
               </li>
             </ul>
             <a
@@ -661,8 +661,12 @@
                   >
                 </li>
 
-
                 {% if user.is_authenticated %}
+                <li class="nav-item">
+                  <button class="nav-link btn-danger" onclick="stopAllLabs()" id="stop-labs-btn" style="background: none; border: none; color: #dc3545;">
+                    Stop All Labs
+                  </button>
+                </li>
                 <li class="nav-item">
                   <a class="nav-link" href='{% url "logout" %}?next=/'
                     >Logout</a
@@ -682,6 +686,31 @@
         </nav>
 
         {% block content %} {% endblock %}
+      </div>
+    </div>
+
+    <!-- Status Modal -->
+    <div class="modal fade" id="statusModal" tabindex="-1" role="dialog" aria-labelledby="statusModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="statusModalLabel">Lab Status</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body">
+            <div class="text-center">
+              <div id="status-spinner" class="spinner-border text-primary" role="status" style="display: none;">
+                <span class="sr-only">Loading...</span>
+              </div>
+              <p id="status-msg" class="mt-3"></p>
+            </div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-close" data-dismiss="modal" id="modal-close-btn">Close</button>
+          </div>
+        </div>
       </div>
     </div>
 
@@ -741,5 +770,136 @@
       }
       
     </script>
+<script>
+    function applyModalTheme() {
+        const isDark = localStorage.getItem('theme') === 'dark' || localStorage.getItem('theme') === null;
+        const modal = document.getElementById('statusModal');
+        
+        if (isDark) {
+            modal.className = 'modal fade modal-dark';
+        } else {
+            modal.className = 'modal fade modal-light';
+        }
+    }
+    
+    async function launchLab(imageName) {
+        const statusMsg = document.getElementById('status-msg');
+        const statusSpinner = document.getElementById('status-spinner');
+        const modal = $('#statusModal');
+        const closeBtn = document.getElementById('modal-close-btn');
+        
+        applyModalTheme();
+        
+        modal.modal('show');
+        statusSpinner.style.display = 'inline-block';
+        statusMsg.innerText = "Provisioning your environment... (this may take 10s)";
+        statusMsg.className = "mt-3 text-info";
+        closeBtn.style.display = 'none';
+        
+        try {
+            const response = await fetch(`/challenge/start-lab/${imageName}/`);
+            const data = await response.json();
+            
+            statusSpinner.style.display = 'none';
+            
+            if (data.status === 'ready' || data.status === 'created') {
+                statusMsg.innerText = "Lab Ready! Opening in new tab...";
+                statusMsg.className = "mt-3 text-success";
+                
+                setTimeout(() => {
+                    window.open(data.url, '_blank');
+                    modal.modal('hide');
+                }, 3000);
+            } else {
+                statusMsg.innerText = "Error: " + data.message;
+                statusMsg.className = "mt-3 text-danger";
+                closeBtn.style.display = 'inline-block';
+            }
+        } catch (error) {
+            console.error(error);
+            statusSpinner.style.display = 'none';
+            statusMsg.innerText = "Connection failed. Check console for details.";
+            statusMsg.className = "mt-3 text-danger";
+            closeBtn.style.display = 'inline-block';
+        }
+    }
+    
+    async function stopAllLabs() {
+        const stopBtn = document.getElementById('stop-labs-btn');
+        const originalText = stopBtn.innerText;
+        const statusMsg = document.getElementById('status-msg');
+        const statusSpinner = document.getElementById('status-spinner');
+        const modal = $('#statusModal');
+        const closeBtn = document.getElementById('modal-close-btn');
+        const modalTitle = document.getElementById('statusModalLabel');
+        
+        applyModalTheme();
+        modalTitle.innerText = "Stop Labs";
+        modal.modal('show');
+        statusSpinner.style.display = 'inline-block';
+        statusMsg.innerText = "Stopping all running labs...";
+        statusMsg.className = "mt-3 text-info";
+        closeBtn.style.display = 'none';
+        
+        stopBtn.innerText = "Stopping...";
+        stopBtn.disabled = true;
+        
+        try {
+            function getCookie(name) {
+                let cookieValue = null;
+                if (document.cookie && document.cookie !== '') {
+                    const cookies = document.cookie.split(';');
+                    for (let i = 0; i < cookies.length; i++) {
+                        const cookie = cookies[i].trim();
+                        if (cookie.substring(0, name.length + 1) === (name + '=')) {
+                            cookieValue = decodeURIComponent(cookie.substring(name.length + 1));
+                            break;
+                        }
+                    }
+                }
+                return cookieValue;
+            }
+            
+            const csrftoken = getCookie('csrftoken');
+            
+            const response = await fetch('/challenge/stop-labs/', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                    'X-CSRFToken': csrftoken
+                }
+            });
+            const data = await response.json();
+            
+            statusSpinner.style.display = 'none';
+            
+            if (data.status === 'success') {
+                statusMsg.innerText = data.message;
+                statusMsg.className = "mt-3 text-success";
+                stopBtn.innerText = "Stopped!";
+                
+                setTimeout(() => {
+                    stopBtn.innerText = originalText;
+                    stopBtn.disabled = false;
+                    modal.modal('hide');
+                }, 3000);
+            } else {
+                statusMsg.innerText = `Error: ${data.message}`;
+                statusMsg.className = "mt-3 text-danger";
+                stopBtn.innerText = originalText;
+                stopBtn.disabled = false;
+                closeBtn.style.display = 'inline-block';
+            }
+        } catch (error) {
+            console.error(error);
+            statusSpinner.style.display = 'none';
+            statusMsg.innerText = "Failed to stop labs. Check console for details.";
+            statusMsg.className = "mt-3 text-danger";
+            stopBtn.innerText = originalText;
+            stopBtn.disabled = false;
+            closeBtn.style.display = 'inline-block';
+        }
+    }
+</script>
   </body>
 </html>
